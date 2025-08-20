@@ -1,0 +1,15 @@
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\bin\Debug\net9.0\CandidatoBusiness.deps.json
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\bin\Debug\net9.0\CandidatoBusiness.dll
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\bin\Debug\net9.0\CandidatoBusiness.pdb
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\bin\Debug\net9.0\CandidatosModel.dll
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\bin\Debug\net9.0\CandidatosModel.pdb
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\obj\Debug\net9.0\CandidatoBusiness.csproj.AssemblyReference.cache
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\obj\Debug\net9.0\CandidatoBusiness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\obj\Debug\net9.0\CandidatoBusiness.AssemblyInfoInputs.cache
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\obj\Debug\net9.0\CandidatoBusiness.AssemblyInfo.cs
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\obj\Debug\net9.0\CandidatoBusiness.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\obj\Debug\net9.0\Candidat.0C325C97.Up2Date
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\obj\Debug\net9.0\CandidatoBusiness.dll
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\obj\Debug\net9.0\refint\CandidatoBusiness.dll
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\obj\Debug\net9.0\CandidatoBusiness.pdb
+C:\Users\labsfiap\Desktop\OPEN EDITORS\CandidatoBusiness\obj\Debug\net9.0\ref\CandidatoBusiness.dll
